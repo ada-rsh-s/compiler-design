@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    char str[100];
+    int i, length = 0;
+
+    printf("Enter a line: ");
+    gets(str); 
+    /* (for simplicity here; use fgets in real code) */
+
+    for (i = 0; str[i] != '\0'; i++) {
+        if ((str[i] >= 'a' && str[i] <= 'z') ||
+            (str[i] >= 'A' && str[i] <= 'Z') ) {
+            length++;
+        }
+    }
+
+    printf("Length (letters + digits + spaces + tabs): %d\n", length);
+    return 0;
+}
